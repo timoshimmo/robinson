@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robinson Ventures Ltd.</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <div class="container">
+            <!-- Logo -->
+            <div class="logo">
+            <img src="img/header_logo.png" alt="Logo" style="height:40px; margin-right:10px;">
+            Robinson Ventures Ltd.
+            </div>
+            <div class="nav-actions">
+                <nav>
+                    <a href="/">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="blogs.html">Blog</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <a href="tel:+234000000000" class="call-btn">CALL US</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="banner-section">
+        <div class="banner-container">
+            <div class="breadcrumb">
+                <a href="/">Home</a>
+                <span>/</span>
+                <span>Contact</span>
+            </div>
+            
+            <h1 class="banner-title">Contact Us</h1>
+            
+            <div class="banner-content">
+                Trusted Partner in Chemical Raw Materials for Over 
+                <span class="highlight">35 Years</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-contact">
+        <div class="subtitle">
+            <h2>Get In Touch With Us</h2>
+            <p>Have questions or need assistance? We're here to help!</p>
+        </div>
+        <div class="contact-section">
+            <div class="contact-info">
+                <div>
+                    <i>📧</i>
+                    <h2>EMAIL</h2>
+                    <p>Have a general question for us?<br><strong>Email us at:</strong><br><a href="mailto:info@robinsonventures.com">info@robinsonventures.com</a></p>
+                </div>
+                <div>
+                    <i>📞</i>
+                    <h2>PHONE</h2>
+                    <p>Mon - Fri from 8am to 5pm<br><strong>Call or send a message:</strong><br><a href="tel:+2348033330000">08033330000</a>, <a href="tel:+2349011111111">09011111111</a></p>
+                </div>
+                <div>
+                    <i>📍</i>
+                    <h2>OFFICE</h2>
+                    <p><strong>You can visit us at:</strong><br>No. 1 Somewhere in Lagos, Opp Yaba Bus Terminal<br>Yaba, Lagos State.</p>
+                </div>
+            </div>
+            <div class="contact-form">
+
+                <div class="form-cols">
+                    <div class="form-group group-width">
+                        <label>Name*</label>
+                        <input type="text" placeholder="enter your first name">
+                    </div>
+                    
+                    <div class="form-group group-width">
+                        <label>Email*</label>
+                        <input type="email" placeholder="you@email.com">
+                    </div>
+                </div>
+               
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="text" placeholder="enter your last name">
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea placeholder="enter your message"></textarea>
+                </div>
+                <button class="send-button">Send Message</button>
+            </div>
+            
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="footer-container">
+           
+            <!-- Left side -->
+            <div class="footer-brand">
+
+                <div class="footer-logo-area">
+                    <img src="img/header_logo.png" alt="Robinson Ventures Logo" class="footer-logo">
+                    <h3>Robinson Ventures Ltd.</h3>
+                </div>
+                <p>
+                    Velit officia ut cupidatat qui laboris aliquip do Lorem dolor eu.
+                    Excepteur quis mollit fugiat laboris ut sunt tempor magna.
+                </p>
+                <button class="chat-btn">💬 Start Live Chat</button>
+            </div>
+
+           <!-- Links -->
+            <div class="footer-links">
+                <div>
+                    <h4>Company</h4>
+                    <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Solutions</h4>
+                    <ul>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="#">Products</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Resources</h4>
+                    <ul>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="faqs.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Follow our socials</h4>
+                    <div class="socials">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-links">
+                <a href="#">Term of Conditions</a>
+                <a href="#">Privacy and Security</a>
+            </div>
+            <a href="#" class="back-to-top" id="backToTop">↑</a>
+        </div>
+    </footer>
+
+
+    <script>
+        const testimonials = document.querySelectorAll(".testimonial-card");
+        const nextBtn = document.querySelector(".testimonial-nav.next");
+        const prevBtn = document.querySelector(".testimonial-nav.prev");
+
+        let index = 0;
+
+        function showTestimonial(i) {
+            testimonials.forEach((card, idx) => {
+                card.classList.remove("active");
+                if (idx === i) {
+                card.classList.add("active");
+                }
+            });
+        }
+
+        function nextTestimonial() {
+            index = (index + 1) % testimonials.length;
+            showTestimonial(index);
+        }
+
+        function prevTestimonial() {
+            index = (index - 1 + testimonials.length) % testimonials.length;
+            showTestimonial(index);
+        }
+
+        nextBtn.addEventListener("click", nextTestimonial);
+        prevBtn.addEventListener("click", prevTestimonial);
+
+        // Auto play every 5s
+        setInterval(nextTestimonial, 5000);
+
+        // Initialize
+        showTestimonial(index);
+    </script>
+
+    <script>
+        const backToTop = document.getElementById("backToTop");
+
+        // Show/hide button on scroll
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 200) {
+            backToTop.classList.add("show");
+            } else {
+            backToTop.classList.remove("show");
+            }
+        });
+
+  // Easing scroll-to-top
+  function easeInOutQuad(t) {
+    return t < 0.5 ? 2*t*t : -1+(4-2*t)*t;
+  }
+
+  function scrollToTop(duration) {
+    const start = window.scrollY;
+    const startTime = performance.now();
+
+    function animate(currentTime) {
+      const elapsed = (currentTime - startTime) / duration;
+      const progress = Math.min(elapsed, 1);
+      const ease = easeInOutQuad(progress);
+
+      window.scrollTo(0, start * (1 - ease));
+
+      if (progress < 1) {
+        requestAnimationFrame(animate);
+      }
+    }
+
+    requestAnimationFrame(animate);
+  }
+
+  backToTop.addEventListener("click", (e) => {
+    e.preventDefault();
+    scrollToTop(800); // 800ms easing scroll
+  });
+</script>
+</body>
+</html>
